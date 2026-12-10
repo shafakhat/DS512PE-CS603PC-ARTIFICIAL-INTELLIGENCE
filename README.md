@@ -1,4 +1,4 @@
-# DS512PE-ARTIFICIAL-INTELLIGENCE
+# DS512PE | CS603PC - ARTIFICIAL-INTELLIGENCE
 ## Prerequisites: 
 1. Programming for problem solving, Data Structures. 
  
